@@ -1,0 +1,28 @@
+/* DHTS × TARKÓ: premium multilingual security landing-page treatment */
+:root{--gold:#e8bd74;--navy:#07172e}
+html{scroll-behavior:smooth}
+body{background:#07172e!important}
+header{position:relative;z-index:5;background:#061326!important;border-bottom:1px solid rgba(232,189,116,.28)!important}
+header .wrap{min-height:92px}
+.brand-pair{gap:18px!important}
+.brand{display:inline-flex;align-items:center;gap:8px;color:#fff!important;text-decoration:none;font-size:clamp(12px,1.2vw,16px);letter-spacing:.05em}
+.brand-logo{width:55px;height:55px;object-fit:contain}
+.languages a{transition:background .2s,border-color .2s;border-color:#64738a!important;color:#f4f7fc!important}
+.languages a:hover,.languages a[aria-current=page]{background:var(--gold)!important;color:#07172e!important;border-color:var(--gold)!important}
+.hero{min-height:clamp(540px,75vh,780px)!important;position:relative;isolation:isolate;display:flex;align-items:center;background:#07172e!important;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:url('/assets/security-hero.svg') 68% center/cover no-repeat;transform:scale(1.015)}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(4,15,33,.99) 0%,rgba(5,19,42,.96) 25%,rgba(5,19,42,.82) 45%,rgba(5,19,42,.38) 67%,rgba(5,19,42,.08) 100%),linear-gradient(0deg,rgba(4,15,33,.55),transparent 38%)}
+.hero .wrap{width:100%;padding-top:70px;padding-bottom:80px}
+.hero h1{font-size:clamp(39px,5.5vw,76px)!important;max-width:690px!important;line-height:1.08!important;letter-spacing:-.035em;margin:17px 0 24px;text-wrap:balance;color:#fff}
+.hero p{max-width:590px!important;font-size:clamp(17px,1.7vw,21px);line-height:1.65;color:#edf3fa!important}
+.hero .kicker,.hero .eyebrow{font-size:12px;letter-spacing:.17em;color:var(--gold)!important;font-weight:800}
+.hero .button{margin-top:18px;padding:15px 25px!important;background:var(--gold)!important;color:#07172e!important;border-radius:6px!important;box-shadow:0 10px 32px #0006;transition:transform .2s,filter .2s}
+.hero .button:hover{transform:translateY(-3px);filter:brightness(1.1)}
+main section:not(.hero){background:#091d38}
+main section:not(.hero):nth-of-type(odd){background:#0d2645}
+.card{box-shadow:0 10px 32px #0002;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:#b98e50}
+h2{letter-spacing:-.02em}
+a:focus-visible,button:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:700px){header .wrap{min-height:auto;padding-top:14px;padding-bottom:14px}.hero{min-height:620px!important;align-items:flex-end}.hero::before{background-position:65% center}.hero::after{background:linear-gradient(0deg,rgba(4,15,33,.99) 0%,rgba(4,15,33,.95) 32%,rgba(4,15,33,.45) 70%,rgba(4,15,33,.16) 100%)}.hero .wrap{padding-top:130px;padding-bottom:52px}.hero h1{font-size:clamp(36px,9vw,52px)!important}.hero p{font-size:16px}.languages{gap:6px!important}.languages a{padding:5px 8px!important}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.hero .button{transition:none}}
