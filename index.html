@@ -518,7 +518,7 @@
 .hero .hero-copy{color:white;text-shadow:0 2px 6px #03101e}
 #syteca{scroll-margin-top:90px}
 @media(max-width:980px){.hero .hero-card{justify-self:center}.hero .hero-note{margin-top:-9%;padding:0 12px}}
-</style></head>
+</style><style>.sy-nav{display:none}@media(max-width:980px){.sy-nav{display:inline}.navlinks.open{max-height:calc(100dvh - 100px);overflow-y:auto}.navlinks.open a{flex-shrink:0;padding:5px 0}}@media(min-width:981px){.navlinks{gap:10px;flex-wrap:wrap;justify-content:center}}</style></head>
 
 <body>
 
@@ -544,6 +544,7 @@
         <a href="#universities" data-i18n="navUniversities">Universities</a>
         <a href="#organisations" data-i18n="navOrganisations">Organisations</a>
         <a href="/business-intelligence/" data-i18n="navBusiness">Business</a>
+        <a href="/syteca/">Syteca<span class="sy-nav" data-i18n="syNav"> – Enterprise IT security</span></a>
         <a href="#course" data-i18n="navCourse">Course</a>
         <a href="#team" data-i18n="navTeam">Team</a>
         <a href="/hu/magannyomozo/" data-i18n="navInvestigations">Magánnyomozás</a>
@@ -748,7 +749,7 @@
         <article class="card"><h3 data-i18n="sytecaEvidence">When something goes wrong</h3><p data-i18n="sytecaEvidenceText">Search recorded activity and replay the relevant part of the session to check which settings changed and when.</p></article>
         <article class="card"><h3 data-i18n="sytecaWho">Who do we recommend it to?</h3><p data-i18n="sytecaWhoText">IT managers who rely on external providers, security teams investigating incidents and internal auditors who need to verify privileged access.</p></article>
       </div>
-      <div class="hero-actions"><a href="mailto:contact@tarko-investigations.com?subject=Syteca%20enquiry" class="btn btn-primary" data-i18n="sytecaCta">Request a Syteca introduction</a><a href="https://www.syteca.com/en" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="sytecaOfficial">Explore Syteca</a></div>
+      <div class="hero-actions"><a href="mailto:contact@tarko-investigations.com?subject=Syteca%20enquiry" class="btn btn-primary" data-i18n="sytecaCta">Request a Syteca introduction</a><a href="/syteca/" class="btn btn-secondary" data-i18n="sytecaOfficial">Explore Syteca</a></div>
       <p class="small" style="margin-top:22px" data-i18n="sytecaDisclosure">Our role is referral and introduction. Product demonstrations, licensing and technical delivery are agreed with Syteca. We may receive a referral commission. Monitoring requires appropriate policies and a lawful, proportionate configuration.</p>
     </div>
   </section>
@@ -1004,6 +1005,7 @@ translations.en.proofQuote7="“Coming from a background in sport and business, 
 translations.en.proofAttribution7="OSINT course participant · anonymous · translated from Hungarian";
 Object.assign(translations.en,{"sytecaEyebrow":"Technology partnership · Syteca","sytecaTitle":"Who changed the settings during maintenance?","sytecaLead":"An external IT provider logs in for scheduled maintenance. The next morning, a critical application stops working. A sign-in log tells you who connected. Syteca can help you review what happened during that session.","sytecaAccess":"Before the work begins","sytecaAccessText":"Control which critical systems administrators and contractors can access and limit permissions to the work required.","sytecaEvidence":"When something goes wrong","sytecaEvidenceText":"Search recorded activity and replay the relevant part of the session to check which settings changed and when.","sytecaWho":"Who do we recommend it to?","sytecaWhoText":"IT managers who rely on external providers, security teams investigating incidents and internal auditors who need to verify privileged access.","sytecaCta":"Request a Syteca introduction","sytecaOfficial":"Explore Syteca","sytecaDisclosure":"Our role is referral and introduction. Product demonstrations, licensing and technical delivery are agreed with Syteca. We may receive a referral commission. Monitoring requires appropriate policies and a lawful, proportionate configuration.","interestSyteca":"Syteca · product enquiry / demonstration","sytecaLink":"For businesses · Syteca access controls →"});
 Object.assign(translations.hu,{"sytecaEyebrow":"Technológiai együttműködés · Syteca","sytecaTitle":"Ki módosította a beállításokat a karbantartás alatt?","sytecaLead":"Egy külső informatikus este belép a rendszerbe. Másnap reggel nem indul el a számlázóprogram. A belépési naplóból kiderül, ki csatlakozott. A Syteca abban segít, hogy azt is vissza lehessen nézni, mi történt a belépés után.","sytecaAccess":"A munka megkezdése előtt","sytecaAccessText":"Megadhatja, hogy a rendszergazdák és a külső szakemberek mely rendszerekhez férjenek hozzá, és milyen jogosultságokat kapjanak a feladathoz.","sytecaEvidence":"Ha valami elromlik","sytecaEvidenceText":"A rögzített események között kereshet, majd visszajátszhatja a munkamenet érintett részét. Így ellenőrizheti, mikor és milyen beállítás változott.","sytecaWho":"Kinek ajánljuk?","sytecaWhoText":"Külső szolgáltatókkal dolgozó informatikai vezetőknek, incidenseket vizsgáló biztonsági csapatoknak és a kiemelt hozzáféréseket ellenőrző belső auditoroknak.","sytecaCta":"Syteca-bemutatót kérek","sytecaOfficial":"A Syteca bemutatása","sytecaDisclosure":"Szerepünk az ajánlás és a kapcsolatfelvétel elősegítése. A termékbemutatóról, a licencelésről és a műszaki megvalósításról a Sytecával történik egyeztetés. Ajánlói jutalékban részesülhetünk. A megfigyelés megfelelő szabályzatokat, jogszerű és arányos beállításokat igényel.","interestSyteca":"Syteca · termékérdeklődés / bemutató","sytecaLink":"Vállalatoknak · Hozzáférések kezelése a Sytecával →"});
+translations.hu.syNav=" – vállalati IT-biztonság";translations.en.syNav=" – Enterprise IT security";
 function setLanguage(lang){
   const t=translations[lang]||translations.en;
   document.documentElement.lang=lang;
