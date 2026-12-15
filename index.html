@@ -729,6 +729,20 @@
     </div>
   </section>
 
+  <section id="syteca" class="bg-mid" aria-labelledby="syteca-title">
+    <div class="container">
+      <div class="section-head"><div><span class="eyebrow" data-i18n="sytecaEyebrow">Technology partnership · Syteca</span><h2 id="syteca-title" data-i18n="sytecaTitle">Control access. Understand what happened.</h2></div></div>
+      <p class="lead" data-i18n="sytecaLead">Tarkó Investigations is a Syteca referral partner. We help interested organisations connect with Syteca to explore privileged access management, session monitoring and security incident investigation.</p>
+      <div class="cards" style="margin-top:28px">
+        <article class="card"><h3 data-i18n="sytecaAccess">Privileged access</h3><p data-i18n="sytecaAccessText">Manage access to critical systems, including permissions for administrators and external service providers.</p></article>
+        <article class="card"><h3 data-i18n="sytecaEvidence">Activity and investigation</h3><p data-i18n="sytecaEvidenceText">Use session recordings and searchable activity records to understand security events and support investigations.</p></article>
+        <article class="card"><h3 data-i18n="sytecaWho">Who can benefit?</h3><p data-i18n="sytecaWhoText">IT and security teams, organisations working with external IT providers, and teams that need traceable access and audit evidence.</p></article>
+      </div>
+      <div class="hero-actions"><a href="mailto:contact@tarko-investigations.com?subject=Syteca%20enquiry" class="btn btn-primary" data-i18n="sytecaCta">Discuss Syteca with us</a><a href="https://www.syteca.com/en" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="sytecaOfficial">Explore Syteca</a></div>
+      <p class="small" style="margin-top:22px" data-i18n="sytecaDisclosure">Our role is referral and introduction. Product demonstrations, licensing and technical delivery are agreed with Syteca. We may receive a referral commission. Monitoring requires appropriate policies and a lawful, proportionate configuration.</p>
+    </div>
+  </section>
+
   <section id="blog">
     <div class="container">
       <div class="section-head">
@@ -790,6 +804,7 @@
               <option data-i18n="interestCorporate">Corporate training / bulk access</option>
               <option data-i18n="interestSpeaking">Speaking opportunity</option>
               <option data-i18n="interestUdemy">Udemy course / individual learning</option>
+              <option value="syteca" data-i18n="interestSyteca">Syteca · product enquiry / demonstration</option>
               <option data-i18n="interestOther">Other</option>
             </select>
           </div>
@@ -977,6 +992,8 @@ translations.hu.proofQuote7="„Mivel en a sport, uzleti eletbol erkeztem a kepz
 translations.hu.proofAttribution7="OSINT-képzésünk résztvevője · név nélkül";
 translations.en.proofQuote7="“Coming from a background in sport and business, I was curious about what new information I would learn. During the course I gained a great deal of useful knowledge that I can apply in both business and sport. I enjoyed the training. The instructor was clearly well prepared, both professionally and in terms of presentation.”";
 translations.en.proofAttribution7="OSINT course participant · anonymous · translated from Hungarian";
+Object.assign(translations.en,{"sytecaEyebrow":"Technology partnership · Syteca","sytecaTitle":"Control access. Understand what happened.","sytecaLead":"Tarkó Investigations is a Syteca referral partner. We help interested organisations connect with Syteca to explore privileged access management, session monitoring and security incident investigation.","sytecaAccess":"Privileged access","sytecaAccessText":"Manage access to critical systems, including permissions for administrators and external service providers.","sytecaEvidence":"Activity and investigation","sytecaEvidenceText":"Use session recordings and searchable activity records to understand security events and support investigations.","sytecaWho":"Who can benefit?","sytecaWhoText":"IT and security teams, organisations working with external IT providers, and teams that need traceable access and audit evidence.","sytecaCta":"Discuss Syteca with us","sytecaOfficial":"Explore Syteca","sytecaDisclosure":"Our role is referral and introduction. Product demonstrations, licensing and technical delivery are agreed with Syteca. We may receive a referral commission. Monitoring requires appropriate policies and a lawful, proportionate configuration.","interestSyteca":"Syteca · product enquiry / demonstration"});
+Object.assign(translations.hu,{"sytecaEyebrow":"Technológiai együttműködés · Syteca","sytecaTitle":"Ellenőrzött hozzáférés. Visszakövethető események.","sytecaLead":"A Tarkó Investigations a Syteca ajánlói partnere. Segítünk összekapcsolni az érdeklődő szervezeteket a Sytecával a kiemelt jogosultságú hozzáférések kezelése, a munkamenetek megfigyelése és a biztonsági incidensek kivizsgálása kapcsán.","sytecaAccess":"Kiemelt hozzáférések","sytecaAccessText":"A kritikus rendszerekhez való hozzáférés és a rendszergazdák, illetve külső informatikai szolgáltatók jogosultságainak kezelése.","sytecaEvidence":"Tevékenység és vizsgálat","sytecaEvidenceText":"Munkamenet-felvételek és kereshető tevékenységi adatok a biztonsági események megértéséhez és a vizsgálatok támogatásához.","sytecaWho":"Kinek lehet hasznos?","sytecaWhoText":"Informatikai és biztonsági csapatoknak, külső IT-szolgáltatókkal dolgozó szervezeteknek, valamint visszakövethető hozzáférést és auditbizonyítékokat igénylő csapatoknak.","sytecaCta":"Érdeklődöm a Sytecáról","sytecaOfficial":"A Syteca bemutatása","sytecaDisclosure":"Szerepünk az ajánlás és a kapcsolatfelvétel elősegítése. A termékbemutatóról, a licencelésről és a műszaki megvalósításról a Sytecával történik egyeztetés. Ajánlói jutalékban részesülhetünk. A megfigyelés megfelelő szabályzatokat, jogszerű és arányos beállításokat igényel.","interestSyteca":"Syteca · termékérdeklődés / bemutató"});
 function setLanguage(lang){
   const t=translations[lang]||translations.en;
   document.documentElement.lang=lang;
