@@ -518,7 +518,21 @@
 .hero .hero-copy{color:white;text-shadow:0 2px 6px #03101e}
 #syteca{scroll-margin-top:90px}
 @media(max-width:980px){.hero .hero-card{justify-self:center}.hero .hero-note{margin-top:-9%;padding:0 12px}}
-</style><style>.sy-nav{display:none}@media(max-width:980px){.sy-nav{display:inline}.navlinks.open{max-height:calc(100dvh - 100px);overflow-y:auto}.navlinks.open a{flex-shrink:0;padding:5px 0}}@media(min-width:981px){.navlinks{gap:10px;flex-wrap:wrap;justify-content:center}}</style><style>.mobile-pair{display:none}.hero-grid .hero-photo{height:auto;mask-image:linear-gradient(black 74%,transparent);-webkit-mask-image:linear-gradient(black 74%,transparent)}.hero-grid .hero-note{margin-top:-5%}@media(max-width:1100px){.hero-grid .hero-card{display:none}.mobile-pair{display:block;margin:16px auto 0}.hero{padding-top:25px}.hero-grid .hero-copy h1{font-size:clamp(1.7rem,7vw,3rem);overflow-wrap:anywhere}.hero-grid{grid-template-columns:minmax(0,1fr)}} </style></head>
+</style><style>.sy-nav{display:none}@media(max-width:980px){.sy-nav{display:inline}.navlinks.open{max-height:calc(100dvh - 100px);overflow-y:auto}.navlinks.open a{flex-shrink:0;padding:5px 0}}@media(min-width:981px){.navlinks{gap:10px;flex-wrap:wrap;justify-content:center}}</style><style>.mobile-pair{display:none}.hero-grid .hero-photo{height:auto;mask-image:linear-gradient(black 74%,transparent);-webkit-mask-image:linear-gradient(black 74%,transparent)}.hero-grid .hero-note{margin-top:-5%}@media(max-width:1100px){.hero-grid .hero-card{display:none}.mobile-pair{display:block;margin:16px auto 0}.hero{padding-top:25px}.hero-grid .hero-copy h1{font-size:clamp(1.7rem,7vw,3rem);overflow-wrap:anywhere}.hero-grid{grid-template-columns:minmax(0,1fr)}} </style><style>
+#team,#reviews,#syteca-demo{scroll-margin-top:110px}
+#syteca-demo [hidden]{display:none}
+#syteca-demo .field{min-width:0}
+#syteca-demo select{max-width:100%;text-overflow:ellipsis}
+#syteca-demo .checkbox-field{flex-direction:row}
+#sendFail{color:#ffd39b;overflow-wrap:anywhere}
+.participant-proof-grid{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#38899f transparent;padding-bottom:12px;cursor:grab}
+.participant-proof-grid figure{flex:0 0 min(87%,520px);scroll-snap-align:start;min-width:0}
+.participant-proof-grid.dragging{scroll-snap-type:none;cursor:grabbing;user-select:none}
+.reviewNav{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:12px;font-variant-numeric:tabular-nums}
+.reviewNav button{background:#102f46;color:#68e4ff;width:44px;height:44px;border:1px solid #38899f;border-radius:50%;font-size:22px;cursor:pointer}
+.reviewNav button:disabled{opacity:.35;cursor:default}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
 
 <body>
 
@@ -619,7 +633,7 @@
     </div>
   </section>
 
-<section class="participant-proof" aria-labelledby="participant-proof-title"><div class="participant-proof-inner"><h2 id="participant-proof-title" data-i18n="proofTitle">Résztvevőink mondták</h2><div class="participant-proof-grid"><figure><blockquote><p data-i18n="proofQuote">„Tarkó Áron kiváló szakember és oktató, aki az alapoktól és a megfelelő jogszabályi háttér ismeretétől vezette a csapatot a gyakorlati példákhoz. Sokan nem is gondolják, hogy az itt megszerzett tudást az élet számtalan területén kamatoztathatják.”</p></blockquote><figcaption data-i18n="proofAttribution">Korábbi élő online OSINT-képzésünk résztvevője · név nélkül közölt visszajelzés</figcaption></figure><figure><blockquote><p data-i18n="proofQuote2">„Hatalmas tudásanyag, amit még szerintem majd át kell olvasni és föl kell dolgozni, amit kaptunk ezen a két hétvégén.”</p></blockquote><figcaption data-i18n="proofAttribution2">Korábbi élő online OSINT-képzésünk résztvevője · név nélkül közölt visszajelzés</figcaption></figure><figure><blockquote><p data-i18n="proofQuote3">„Én nagyon köszönöm, hogy itt lehettem. Nagyon nagy élmény volt. […] Katonai értelemben véve mondom, hogy többször műveleti területen — Irak, Afganisztán, Koszovó — hasonló módszerekkel, teljesen hasonló módszerekkel dolgoztunk az adott felderítési információ ellenőrzésére.”</p></blockquote><figcaption data-i18n="proofAttribution3">Korábbi katonai elemző-értékelő főtiszt, OSINT-képzésünk résztvevője · név nélkül</figcaption></figure><figure><blockquote><p data-i18n="proofQuote4">„Különösen tetszett, hogy az online képzés rendkívül gyakorlatias volt, és a megszerzett tudást a gyakorlatban is alkalmazható módon adta át.”</p></blockquote><figcaption data-i18n="proofAttribution4">Zétény K. · korábbi OSINT-képzésünk résztvevője</figcaption></figure><figure><blockquote><p data-i18n="proofQuote5">„Az OSINT-képzést hasznosnak és szemléletformálónak találtam. Számomra a nyílt forrású információk tudatos keresése, ellenőrzése és összekapcsolása bizonyult a leghasznosabbnak. A megszerzett ismeretek a munkában és a hétköznapi tájékozódásban is jól alkalmazhatók. Ajánlom mindenkinek, aki szeretne alaposabban utánajárni egy témának, és kritikusabban értékelni az interneten elérhető információkat.”</p></blockquote><figcaption data-i18n="proofAttribution5">Covic Renáta · OSINT-képzésünk résztvevője</figcaption></figure><figure><blockquote><p data-i18n="proofQuote6">„Számomra a képzés rendkívül értékes szakmai élmény volt. Az oktató magas szintű felkészültsége, nemzetközi tapasztalata és gyakorlatias szemlélete különösen meggyőző volt. Rengeteg hasznos tudással és pozitív tapasztalattal gazdagodtam, annak ellenére hogy a szakmában dolgozom.”</p></blockquote><figcaption data-i18n="proofAttribution6">OSINT-képzésünk résztvevője · név nélkül</figcaption></figure><figure><blockquote><p data-i18n="proofQuote7">„Mivel en a sport, uzleti eletbol erkeztem a kepzesre ezert kivancsian vartam hogy milyen uj informaciokat kapok. A kepzes soran nagyon sok hasznos informaciot kaptam amit az uzleti eletben es a sportban is hasznosithatok. A kepzesen jol ereztem magam. Az eloadon hallatszott es latszott hogy szakmailag es prezentalas szinten felkeszult.”</p></blockquote><figcaption data-i18n="proofAttribution7">OSINT-képzésünk résztvevője · név nélkül</figcaption></figure></div><a class="proof-cta" href="/humint-osint-kepzes-januar/" data-i18n="proofCta">Megnézem a következő OSINT-képzést →</a></div></section>
+<section id="reviews" class="participant-proof" aria-labelledby="participant-proof-title"><div class="participant-proof-inner"><h2 id="participant-proof-title" data-i18n="proofTitle">Résztvevőink mondták</h2><div class="participant-proof-grid" tabindex="0" role="group" aria-labelledby="participant-proof-title"><figure><blockquote><p data-i18n="proofQuote">„Tarkó Áron kiváló szakember és oktató, aki az alapoktól és a megfelelő jogszabályi háttér ismeretétől vezette a csapatot a gyakorlati példákhoz. Sokan nem is gondolják, hogy az itt megszerzett tudást az élet számtalan területén kamatoztathatják.”</p></blockquote><figcaption data-i18n="proofAttribution">Korábbi élő online OSINT-képzésünk résztvevője · név nélkül közölt visszajelzés</figcaption></figure><figure><blockquote><p data-i18n="proofQuote2">„Hatalmas tudásanyag, amit még szerintem majd át kell olvasni és föl kell dolgozni, amit kaptunk ezen a két hétvégén.”</p></blockquote><figcaption data-i18n="proofAttribution2">Korábbi élő online OSINT-képzésünk résztvevője · név nélkül közölt visszajelzés</figcaption></figure><figure><blockquote><p data-i18n="proofQuote3">„Én nagyon köszönöm, hogy itt lehettem. Nagyon nagy élmény volt. […] Katonai értelemben véve mondom, hogy többször műveleti területen — Irak, Afganisztán, Koszovó — hasonló módszerekkel, teljesen hasonló módszerekkel dolgoztunk az adott felderítési információ ellenőrzésére.”</p></blockquote><figcaption data-i18n="proofAttribution3">Korábbi katonai elemző-értékelő főtiszt, OSINT-képzésünk résztvevője · név nélkül</figcaption></figure><figure><blockquote><p data-i18n="proofQuote4">„Különösen tetszett, hogy az online képzés rendkívül gyakorlatias volt, és a megszerzett tudást a gyakorlatban is alkalmazható módon adta át.”</p></blockquote><figcaption data-i18n="proofAttribution4">Zétény K. · korábbi OSINT-képzésünk résztvevője</figcaption></figure><figure><blockquote><p data-i18n="proofQuote5">„Az OSINT-képzést hasznosnak és szemléletformálónak találtam. Számomra a nyílt forrású információk tudatos keresése, ellenőrzése és összekapcsolása bizonyult a leghasznosabbnak. A megszerzett ismeretek a munkában és a hétköznapi tájékozódásban is jól alkalmazhatók. Ajánlom mindenkinek, aki szeretne alaposabban utánajárni egy témának, és kritikusabban értékelni az interneten elérhető információkat.”</p></blockquote><figcaption data-i18n="proofAttribution5">Covic Renáta · OSINT-képzésünk résztvevője</figcaption></figure><figure><blockquote><p data-i18n="proofQuote6">„Számomra a képzés rendkívül értékes szakmai élmény volt. Az oktató magas szintű felkészültsége, nemzetközi tapasztalata és gyakorlatias szemlélete különösen meggyőző volt. Rengeteg hasznos tudással és pozitív tapasztalattal gazdagodtam, annak ellenére hogy a szakmában dolgozom.”</p></blockquote><figcaption data-i18n="proofAttribution6">OSINT-képzésünk résztvevője · név nélkül</figcaption></figure><figure><blockquote><p data-i18n="proofQuote7">„Mivel en a sport, uzleti eletbol erkeztem a kepzesre ezert kivancsian vartam hogy milyen uj informaciokat kapok. A kepzes soran nagyon sok hasznos informaciot kaptam amit az uzleti eletben es a sportban is hasznosithatok. A kepzesen jol ereztem magam. Az eloadon hallatszott es latszott hogy szakmailag es prezentalas szinten felkeszult.”</p></blockquote><figcaption data-i18n="proofAttribution7">OSINT-képzésünk résztvevője · név nélkül</figcaption></figure></div><div class="reviewNav"><button type="button" id="prevReview">←</button><span aria-live="polite" id="positionReview"></span><button type="button" id="nextReview">→</button></div><a class="proof-cta" href="/humint-osint-kepzes-januar/" data-i18n="proofCta">Megnézem a következő OSINT-képzést →</a></div></section>
   <section class="business-feature" id="business-intelligence">
     <div class="container">
       <div class="business-panel">
@@ -732,7 +746,7 @@
         <div><span class="eyebrow" data-i18n="meetTeam">Meet the team</span><h2 data-i18n="teamTitle">The people behind the course</h2></div>
         <p class="lead" data-i18n="teamLead">The project combines practical learning design, business development, academic research and specialist European investigative knowledge.</p>
       </div>
-      <img src="/assets/tarko-komporday.svg" alt="Komporday Dávid és Tarkó Áron" width="1280" height="720" loading="lazy" style="width:100%;max-width:740px;height:auto;margin:0 auto 28px;border-radius:18px"><div class="team-grid">
+      <div class="team-grid">
         <article class="card person"><img src="david-portrait.jpg" alt="Dávid Komporday"><div><h3>Dávid Komporday</h3><span class="role" data-i18n="davidRole">Course Creator & Presenter</span><p data-i18n="davidBio">Dávid created and presents the Udemy course, adapting academic research into a practical, visual and accessible professional learning experience for European audiences.</p></div></article>
         <article class="card person"><img src="aron-portrait.jpg" alt="Áron Tarkó"><div><h3>Áron Tarkó</h3><span class="role" data-i18n="aronRole">Academic Lead & Subject Matter Expert</span><p data-i18n="aronBio">Áron contributes the research and investigative expertise behind the methodology, with a focus on European information gathering, ethics and legal frameworks.</p></div></article>
       </div>
@@ -749,7 +763,7 @@
         <article class="card"><h3 data-i18n="sytecaEvidence">When something goes wrong</h3><p data-i18n="sytecaEvidenceText">Search recorded activity and replay the relevant part of the session to check which settings changed and when.</p></article>
         <article class="card"><h3 data-i18n="sytecaWho">Who do we recommend it to?</h3><p data-i18n="sytecaWhoText">IT managers who rely on external providers, security teams investigating incidents and internal auditors who need to verify privileged access.</p></article>
       </div>
-      <div class="hero-actions"><a href="mailto:contact@tarko-investigations.com?subject=Syteca%20enquiry" class="btn btn-primary" data-i18n="sytecaCta">Request a Syteca introduction</a><a href="/syteca/" class="btn btn-secondary" data-i18n="sytecaOfficial">Explore Syteca</a></div>
+      <div class="hero-actions"><a href="#syteca-demo" class="btn btn-primary" data-i18n="sytecaCta">Request a Syteca demo</a><a href="/syteca/" class="btn btn-secondary" data-i18n="sytecaOfficial">Explore Syteca</a></div>
       <p class="small" style="margin-top:22px" data-i18n="sytecaDisclosure">Our role is referral and introduction. Product demonstrations, licensing and technical delivery are agreed with Syteca. We may receive a referral commission. Monitoring requires appropriate policies and a lawful, proportionate configuration.</p>
     </div>
   </section>
@@ -795,7 +809,7 @@
   </section>
 
   <section id="contact">
-    <div class="container form-box">
+    <div class="container form-box" id="syteca-demo">
       <span class="eyebrow" data-i18n="contactEyebrow">Contact</span>
       <h2 style="margin:12px 0 10px" data-i18n="contactTitle">Let’s discuss the right next step</h2>
       <p class="lead" style="margin-bottom:22px" data-i18n="contactLead">Use this form for university collaboration, guest lectures, professional organisation partnerships, corporate training, speaking opportunities or individual course questions.</p>
@@ -819,12 +833,12 @@
               <option data-i18n="interestOther">Other</option>
             </select>
           </div>
-          <div class="field full"><label for="contact-message" data-i18n="labelMessage">Message</label><textarea id="contact-message" name="message" data-i18n-placeholder="messagePlaceholder"></textarea></div>
+          <div class="field demoField" hidden><label for="requester" data-i18n="who"></label><select name="requester" id="requester" disabled required><option value="" data-i18n="selectChoose"></option><option value="individual" data-i18n="individual"></option><option value="org" data-i18n="org"></option></select></div><div class="field demoField" hidden><label for="demo_area" data-i18n="area"></label><select name="demo_area" id="demo_area" disabled required><option value="" data-i18n="selectChoose"></option><option value="access" data-i18n="access"></option><option value="admin" data-i18n="admin"></option><option value="review" data-i18n="review"></option><option value="audit" data-i18n="audit"></option><option value="otherDemo" data-i18n="otherDemo"></option></select></div><div class="field full"><label for="contact-message" data-i18n="labelMessage">Message</label><textarea id="contact-message" name="message" data-i18n-placeholder="messagePlaceholder"></textarea></div>
           <div class="field full checkbox-field"><input id="privacy" type="checkbox" name="privacy_policy_agreed" required><label for="privacy" data-i18n-html="privacyAgree">I have read and agree to the <a href="#privacy-policy">Privacy Policy</a>.</label></div>
           <div class="field full checkbox-field"><input id="updates" type="checkbox" name="updates_opt_in"><label for="updates" data-i18n="updatesAgree">I would like to receive occasional updates about new courses, webinars and learning opportunities.</label></div>
         </div>
         <button class="btn btn-primary submit" type="submit" data-i18n="sendEnquiry">Send Enquiry</button>
-        <div class="success-box" id="contactSuccess"><strong data-i18n="thankYou">Thank you.</strong><br><span data-i18n="contactSuccessText">Your enquiry has been received. We personally review every message and will get back to you shortly.</span></div>
+        <p id="sendFail" hidden role="alert" data-i18n="failed"></p><div class="success-box" role="status" id="contactSuccess"><strong data-i18n="thankYou">Thank you.</strong><br><span data-i18n="contactSuccessText">Your enquiry has been received. We personally review every message and will get back to you shortly.</span></div>
       </form>
     </div>
   </section>
@@ -1003,10 +1017,12 @@ translations.hu.proofQuote7="„Mivel en a sport, uzleti eletbol erkeztem a kepz
 translations.hu.proofAttribution7="OSINT-képzésünk résztvevője · név nélkül";
 translations.en.proofQuote7="“Coming from a background in sport and business, I was curious about what new information I would learn. During the course I gained a great deal of useful knowledge that I can apply in both business and sport. I enjoyed the training. The instructor was clearly well prepared, both professionally and in terms of presentation.”";
 translations.en.proofAttribution7="OSINT course participant · anonymous · translated from Hungarian";
-Object.assign(translations.en,{"sytecaEyebrow":"Technology partnership · Syteca","sytecaTitle":"Who changed the settings during maintenance?","sytecaLead":"An external IT provider logs in for scheduled maintenance. The next morning, a critical application stops working. A sign-in log tells you who connected. Syteca can help you review what happened during that session.","sytecaAccess":"Before the work begins","sytecaAccessText":"Control which critical systems administrators and contractors can access and limit permissions to the work required.","sytecaEvidence":"When something goes wrong","sytecaEvidenceText":"Search recorded activity and replay the relevant part of the session to check which settings changed and when.","sytecaWho":"Who do we recommend it to?","sytecaWhoText":"IT managers who rely on external providers, security teams investigating incidents and internal auditors who need to verify privileged access.","sytecaCta":"Request a Syteca introduction","sytecaOfficial":"Explore Syteca","sytecaDisclosure":"Our role is referral and introduction. Product demonstrations, licensing and technical delivery are agreed with Syteca. We may receive a referral commission. Monitoring requires appropriate policies and a lawful, proportionate configuration.","interestSyteca":"Syteca · product enquiry / demonstration","sytecaLink":"For businesses · Syteca access controls →"});
+Object.assign(translations.en,{"sytecaEyebrow":"Technology partnership · Syteca","sytecaTitle":"Who changed the settings during maintenance?","sytecaLead":"An external IT provider logs in for scheduled maintenance. The next morning, a critical application stops working. A sign-in log tells you who connected. Syteca can help you review what happened during that session.","sytecaAccess":"Before the work begins","sytecaAccessText":"Control which critical systems administrators and contractors can access and limit permissions to the work required.","sytecaEvidence":"When something goes wrong","sytecaEvidenceText":"Search recorded activity and replay the relevant part of the session to check which settings changed and when.","sytecaWho":"Who do we recommend it to?","sytecaWhoText":"IT managers who rely on external providers, security teams investigating incidents and internal auditors who need to verify privileged access.","sytecaCta":"Request a Syteca demo","sytecaOfficial":"Explore Syteca","sytecaDisclosure":"Our role is referral and introduction. Product demonstrations, licensing and technical delivery are agreed with Syteca. We may receive a referral commission. Monitoring requires appropriate policies and a lawful, proportionate configuration.","interestSyteca":"Syteca · product enquiry / demonstration","sytecaLink":"For businesses · Syteca access controls →"});
 Object.assign(translations.hu,{"sytecaEyebrow":"Technológiai együttműködés · Syteca","sytecaTitle":"Ki módosította a beállításokat a karbantartás alatt?","sytecaLead":"Egy külső informatikus este belép a rendszerbe. Másnap reggel nem indul el a számlázóprogram. A belépési naplóból kiderül, ki csatlakozott. A Syteca abban segít, hogy azt is vissza lehessen nézni, mi történt a belépés után.","sytecaAccess":"A munka megkezdése előtt","sytecaAccessText":"Megadhatja, hogy a rendszergazdák és a külső szakemberek mely rendszerekhez férjenek hozzá, és milyen jogosultságokat kapjanak a feladathoz.","sytecaEvidence":"Ha valami elromlik","sytecaEvidenceText":"A rögzített események között kereshet, majd visszajátszhatja a munkamenet érintett részét. Így ellenőrizheti, mikor és milyen beállítás változott.","sytecaWho":"Kinek ajánljuk?","sytecaWhoText":"Külső szolgáltatókkal dolgozó informatikai vezetőknek, incidenseket vizsgáló biztonsági csapatoknak és a kiemelt hozzáféréseket ellenőrző belső auditoroknak.","sytecaCta":"Syteca-bemutatót kérek","sytecaOfficial":"A Syteca bemutatása","sytecaDisclosure":"Szerepünk az ajánlás és a kapcsolatfelvétel elősegítése. A termékbemutatóról, a licencelésről és a műszaki megvalósításról a Sytecával történik egyeztetés. Ajánlói jutalékban részesülhetünk. A megfigyelés megfelelő szabályzatokat, jogszerű és arányos beállításokat igényel.","interestSyteca":"Syteca · termékérdeklődés / bemutató","sytecaLink":"Vállalatoknak · Hozzáférések kezelése a Sytecával →"});
 translations.hu.syNav=" – vállalati IT-biztonság";translations.en.syNav=" – Enterprise IT security";
-Object.assign(translations.hu,{syPost:"Este karbantartás, reggel leállás. Ki hibázott?",sySummary:"Hogyan változtatja meg egyetlen időpont a vizsgálat irányát?"});Object.assign(translations.en,{syPost:"Overnight maintenance, morning outage. Who made a mistake?",sySummary:"How a single timestamp changes an investigation."});function setLanguage(lang){
+Object.assign(translations.hu,{syPost:"Este karbantartás, reggel leállás. Ki hibázott?",sySummary:"Hogyan változtatja meg egyetlen időpont a vizsgálat irányát?"});Object.assign(translations.en,{syPost:"Overnight maintenance, morning outage. Who made a mistake?",sySummary:"How a single timestamp changes an investigation."});Object.assign(translations.en,{"demoTitle":"Request a Syteca demo","demoLead":"Tell us what you would like to see. We’ll email you to arrange a time.","who":"I am enquiring","individual":"As an individual","org":"On behalf of an organisation","company":"Company or organisation","area":"Area of interest","access":"Access for external providers","admin":"Administrator permissions","review":"Session replay and incident review","audit":"Internal audit","otherDemo":"General overview or other topic","demoMsg":"Questions or preferred time (optional)","demoHint":"Please omit sensitive system details.","failed":"Submission failed. Please retry or email contact@tarko-investigations.com.","prevReview":"Previous review","nextReview":"Next review"});
+Object.assign(translations.hu,{"demoTitle":"Syteca-bemutatót kérek","demoLead":"Írja meg, mit szeretne megnézni. A megadott e-mail-címen egyeztetünk időpontot.","who":"Milyen minőségben érdeklődik?","individual":"Magánszemélyként","org":"Cég vagy szervezet képviseletében","company":"Cég vagy szervezet neve","area":"Mi érdekli leginkább?","access":"Külső szolgáltatók hozzáférése","admin":"Rendszergazdai jogosultságok","review":"Munkamenetek visszanézése és incidensvizsgálat","audit":"Belső ellenőrzés","otherDemo":"Általános bemutató vagy egyéb téma","demoMsg":"Kérdések vagy megfelelő időpont (nem kötelező)","demoHint":"Kérjük, ne adjon meg bizalmas rendszeradatokat.","failed":"Sikertelen küldés. Próbálja újra, vagy írjon a contact@tarko-investigations.com címre.","prevReview":"Előző vélemény","nextReview":"Következő vélemény"});
+function setLanguage(lang){
   const t=translations[lang]||translations.en;
   document.documentElement.lang=lang;
   document.title=t.pageTitle;
@@ -1044,12 +1060,62 @@ document.getElementById("declineCookie").onclick=()=>{localStorage.setItem("eil_
 function encodeFormData(form){return new URLSearchParams(new FormData(form)).toString()}
 
 const contactForm=document.getElementById("contactForm");
-contactForm.addEventListener("submit",e=>{
-  e.preventDefault();
-  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:encodeFormData(contactForm)})
-    .then(()=>{document.getElementById("contactSuccess").classList.add("active");contactForm.reset()})
-    .catch(()=>contactForm.submit());
+(()=>{
+const $=id=>document.getElementById(id),topic=$('contact-topic'),who=$('requester'),org=$('contact-org'),send=contactForm.querySelector('button[type=submit]'),success=$('contactSuccess'),fail=$('sendFail');
+const lang=()=>translations[document.documentElement.lang]||translations.en;
+const track=document.querySelector('.participant-proof-grid'),prev=$('prevReview'),next=$('nextReview');
+function render(){
+ const demo=topic.value==='syteca',business=demo&&who.value==='org',t=lang();
+ for(const [selector,key,normal] of [['#syteca-demo h2','demoTitle','contactTitle'],['#syteca-demo .lead','demoLead','contactLead'],['label[for="contact-message"]','demoMsg','labelMessage'],['label[for="contact-org"]','company','labelOrganisation'],['#contactForm .submit','demoTitle','sendEnquiry']]){
+ document.querySelector(selector).textContent=t[demo?key:normal];
+ }
+ $('contact-message').placeholder=demo?t.demoHint:t.messagePlaceholder;
+ for(const f of contactForm.querySelectorAll('.demoField')){f.hidden=!demo;f.querySelector('select').disabled=!demo}
+ org.required=business;org.disabled=demo&&!business;org.parentElement.hidden=org.disabled;org.placeholder=business?'':t.optional;
+ prev.setAttribute('aria-label',t.prevReview);next.setAttribute('aria-label',t.nextReview)
+}
+function route(){
+ if(location.hash==='#syteca-demo')topic.value='syteca';
+ else if(location.hash==='#contact'&&topic.value==='syteca')topic.value='';
+ render()
+}
+window.addEventListener('hashchange',route);
+document.querySelectorAll('a[href="#syteca-demo"]').forEach(a=>a.addEventListener('click',()=>{topic.value='syteca';success.classList.remove('active');render()}));
+topic.onchange=who.onchange=render;
+new MutationObserver(render).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});route();
+contactForm.addEventListener('input',()=>{success.classList.remove('active');fail.hidden=true});
+contactForm.addEventListener('submit',async e=>{
+ e.preventDefault();if(send.disabled)return;
+ const body=encodeFormData(contactForm),demo=topic.value==='syteca';
+ send.disabled=true;fail.hidden=true;success.classList.remove('active');
+ try{
+ const res=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body});
+ if(!res.ok)throw Error();
+ contactForm.reset();if(demo)topic.value='syteca';render();success.classList.add('active')
+ }catch{fail.hidden=false}finally{send.disabled=false}
 });
+const cards=[...track.children],step=()=>cards[1].offsetLeft-cards[0].offsetLeft,reduce=matchMedia('(prefers-reduced-motion: reduce)');
+let timer,used=false,drag;
+function stop(){used=true;clearTimeout(timer)}
+function move(d){track.scrollBy({left:d*step(),behavior:reduce.matches?'auto':'smooth'})}
+function update(){
+ prev.disabled=track.scrollLeft<2;next.disabled=track.scrollLeft+track.clientWidth>=track.scrollWidth-2;
+ const first=Math.max(1,Math.floor((track.scrollLeft+4)/step())+1),last=Math.min(cards.length,Math.max(first,Math.floor((track.scrollLeft+track.clientWidth+18)/step())));
+ const count=(first===last?first:first+'–'+last)+' / '+cards.length;
+ if($('positionReview').textContent!==count)$('positionReview').textContent=count
+}
+prev.onclick=()=>{stop();move(-1)};next.onclick=()=>{stop();move(1)};
+track.onscroll=update;window.addEventListener('resize',update);update();
+for(const ev of ['pointerdown','focusin','wheel'])$('reviews').addEventListener(ev,stop,{passive:true});
+track.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowRight'?1:-1)}};
+track.onpointerdown=e=>{if(e.pointerType==='mouse'&&e.button===0){drag=[e.clientX,track.scrollLeft];track.setPointerCapture(e.pointerId);track.classList.add('dragging')}};
+track.onpointermove=e=>{if(drag)track.scrollLeft=drag[1]+drag[0]-e.clientX};
+track.onlostpointercapture=()=>{drag=null;track.classList.remove('dragging')};
+if('IntersectionObserver' in window)new IntersectionObserver(([entry])=>{
+ clearTimeout(timer);
+ if(entry.intersectionRatio>=.35&&!used&&!reduce.matches)timer=setTimeout(()=>{if(!used&&!document.hidden&&track.scrollLeft<2)move(1);used=true},1100)
+},{threshold:.35}).observe(track)
+})();
 </script>
 <script src="/guide-download.js"></script>
 <script src="/legal-language.js"></script>
