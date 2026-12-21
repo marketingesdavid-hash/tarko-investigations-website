@@ -544,7 +544,7 @@ grid-template-columns:repeat(3,1fr);
 #reviews figure:nth-child(n+4) p{font-size:.92rem}
 #reviews figcaption{font-size:.84rem;line-height:1.35;color:#68e4ff;margin-top:10px}
 #reviews .reviewNav,#reviews .proof-cta{margin-top:12px}
-</style><style>html[lang=hu] .alerts-en,html:not([lang=hu]) .alerts-hu{display:none!important}</style></head>
+</style><style>html[lang=hu] .alerts-en,html:not([lang=hu]) .alerts-hu{display:none!important}</style><style>.ti-events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-top:36px;scroll-margin-top:100px}.ti-event{display:block;overflow:hidden;border:1px solid #275069;border-radius:16px;background:#10263b;color:#70e1e9;text-decoration:none}.ti-event span{display:block;padding:14px 18px;font-weight:bold}.ti-event img{width:100%;height:auto;display:block}.ti-event:hover{border-color:#70e1e9}@media(max-width:760px){.ti-events{grid-template-columns:1fr}}</style></head>
 
 <body>
 
@@ -600,7 +600,7 @@ grid-template-columns:repeat(3,1fr);
           <span class="pill" data-i18n="badgeOrganisations">Professional Organisations</span>
           <span class="pill" data-i18n="badgeCompliance">Compliance & Corporate Investigations</span>
         </div>
-        <div class="hero-actions">
+        <div class="hero-actions"><a class="btn btn-primary alerts-hu" href="#webinars">Ingyenes előadások →</a><a class="btn btn-primary alerts-en" href="#webinars">Free webinars →</a>
           <button class="btn btn-primary" data-open-guide data-i18n="downloadGuide">Download the Investigative Guide</button>
           <a class="btn btn-secondary" href="#contact" data-i18n="discussCollaboration">Discuss Collaboration</a>
         </div>
@@ -619,7 +619,7 @@ grid-template-columns:repeat(3,1fr);
     </div>
   </section>
 
-  <section class="live-courses" id="live-courses">
+  <div class="container ti-events" id="webinars"><a class="ti-event" data-end="2027-01-05T18:00:00Z" href="/ingyenes-eloadas/?utm_source=home"><img src="/assets/webinar-hu.jpg" alt="Mit lát egy nyomozó, amit mások nem vesznek észre?"><span>Magyar · január 5. · Regisztráció →</span></a><a class="ti-event" data-end="2027-01-20T18:00:00Z" href="/en/free-webinar/?utm_source=home"><img src="/assets/webinar-en.jpg" alt="Think Like an Investigator – What Others Fail to Notice"><span>English · January 20 · Register →</span></a></div><section class="live-courses" id="live-courses">
     <div class="container">
       <div class="section-head">
         <div>
@@ -1148,4 +1148,4 @@ if (Date.now() >= Date.parse("2026-11-20T23:00:00Z")) {
 <script>for(const [lang,deadline,fee,note] of [['IMINT','2027-01-03T22:59:59Z','44 990 Ft','Normál részvételi díj.'],['Magyar','2027-01-07T22:59:59Z','44 990 Ft','Normál részvételi díj.'],['English','2027-01-21T22:59:59Z','€149','Regular participation fee.']]){if(Date.now()>Date.parse(deadline)){const p=document.querySelector('[data-jan-fee="'+lang+'"]');const n=document.querySelector('[data-jan-note="'+lang+'"]');if(p)p.textContent=fee;if(n)n.textContent=note;}}</script>
 
 
-</body></html>
+<script>document.querySelectorAll('.ti-event').forEach(el=>{if(Date.now()>=Date.parse(el.dataset.end))el.remove()});if(!document.querySelector('.ti-event'))document.querySelectorAll('#webinars,a[href="#webinars"]').forEach(el=>el.remove())</script></body></html>
