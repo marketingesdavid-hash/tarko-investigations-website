@@ -544,7 +544,21 @@ grid-template-columns:repeat(3,1fr);
 #reviews figure:nth-child(n+4) p{font-size:.92rem}
 #reviews figcaption{font-size:.84rem;line-height:1.35;color:#68e4ff;margin-top:10px}
 #reviews .reviewNav,#reviews .proof-cta{margin-top:12px}
-</style><style>html[lang=hu] .alerts-en,html:not([lang=hu]) .alerts-hu{display:none!important}</style><style>.ti-events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-top:36px;scroll-margin-top:100px}.ti-event{display:block;overflow:hidden;border:1px solid #275069;border-radius:16px;background:#10263b;color:#70e1e9;text-decoration:none}.ti-event span{display:block;padding:14px 18px;font-weight:bold}.ti-event img{width:100%;height:auto;display:block}.ti-event:hover{border-color:#70e1e9}@media(max-width:760px){.ti-events{grid-template-columns:1fr}}</style></head>
+</style><style>html[lang=hu] .alerts-en,html:not([lang=hu]) .alerts-hu{display:none!important}</style><style>.ti-events{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;padding-top:36px;scroll-margin-top:100px}.ti-event{display:block;overflow:hidden;border:1px solid #275069;border-radius:16px;background:#10263b;color:#70e1e9;text-decoration:none}.ti-event span{display:block;padding:14px 18px;font-weight:bold}.ti-event img{width:100%;height:auto;display:block}.ti-event:hover{border-color:#70e1e9}@media(max-width:760px){.ti-events{grid-template-columns:1fr}}</style><style>
+.ti-watch{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 16px system-ui;color:#b1eef3;padding:12px 16px;text-decoration:none;border:1px solid #477489;border-radius:10px;background:#0b1c2d}
+.ti-watch:hover,.ti-watch:focus-visible{border-color:#75e4ef;color:white}
+.ti-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:16px}
+.ti-actions a{flex:auto;text-align:center}
+.ti-join{padding:13px 15px;border-radius:10px;background:#66dfea;color:#071524;font:700 16px system-ui;text-decoration:none}
+#ti-film{width:min(94vw,420px);border:1px solid #31516a;padding:14px;border-radius:18px;background:#071524;color:white;text-align:center}
+#ti-film::backdrop{background:#010a15df}
+#ti-film button{background:transparent;color:white;width:auto;cursor:pointer;margin:0;padding:4px 10px;font:26px/1 system-ui;border:none}
+#ti-film iframe{display:block;margin:10px auto 16px;width:min(100%,36vh,36dvh);aspect-ratio:9/16;border:none;border-radius:10px}
+#ti-film .ti-join{display:block}
+#ti-film .external{color:#abdce6;font:14px system-ui;text-decoration:underline}
+header .ti-watch{margin-top:12px}
+@media(max-width:760px){header .ti-watch{width:100%}}
+</style></head>
 
 <body>
 
@@ -619,7 +633,7 @@ grid-template-columns:repeat(3,1fr);
     </div>
   </section>
 
-  <div class="container ti-events" id="webinars"><a class="ti-event" data-end="2027-01-05T18:00:00Z" href="/ingyenes-eloadas/?utm_source=home"><img src="/assets/webinar-hu.jpg" alt="Mit lát egy nyomozó, amit mások nem vesznek észre?"><span>Magyar · január 5. · Regisztráció →</span></a><a class="ti-event" data-end="2027-01-20T18:00:00Z" href="/en/free-webinar/?utm_source=home"><img src="/assets/webinar-en.jpg" alt="Think Like an Investigator – What Others Fail to Notice"><span>English · January 20 · Register →</span></a></div><section class="live-courses" id="live-courses">
+  <div class="container ti-events" id="webinars"><div class="ti-event" data-end="2027-01-05T18:00:00Z"><a href="/ingyenes-eloadas/?utm_source=home"><img src="/assets/webinar-hu.jpg" alt="Mit lát egy nyomozó, amit mások nem vesznek észre?"></a><div class="ti-actions"><a class="ti-join" href="/ingyenes-eloadas/?utm_source=home#register">Jan. 5. · Ingyenes regisztráció →</a><a class="ti-watch" lang="hu" data-join="/ingyenes-eloadas/?utm_source=home#register" href="https://youtube.com/shorts/6XSP6P7g9oM" target="_blank" rel="noopener">▶ Megnézem az ízelítőt</a></div></div><div class="ti-event" data-end="2027-01-20T18:00:00Z"><a href="/en/free-webinar/?utm_source=home"><img src="/assets/webinar-en.jpg" alt="Think Like an Investigator – What Others Fail to Notice"></a><div class="ti-actions"><a class="ti-join" href="/en/free-webinar/?utm_source=home#register">Jan 20 · Register for free →</a><a class="ti-watch" lang="en" data-join="/en/free-webinar/?utm_source=home#register" href="https://youtube.com/shorts/tckEtXTPB1o" target="_blank" rel="noopener">▶ Watch the preview</a></div></div></div><section class="live-courses" id="live-courses">
     <div class="container">
       <div class="section-head">
         <div>
@@ -1148,4 +1162,25 @@ if (Date.now() >= Date.parse("2026-11-20T23:00:00Z")) {
 <script>for(const [lang,deadline,fee,note] of [['IMINT','2027-01-03T22:59:59Z','44 990 Ft','Normál részvételi díj.'],['Magyar','2027-01-07T22:59:59Z','44 990 Ft','Normál részvételi díj.'],['English','2027-01-21T22:59:59Z','€149','Regular participation fee.']]){if(Date.now()>Date.parse(deadline)){const p=document.querySelector('[data-jan-fee="'+lang+'"]');const n=document.querySelector('[data-jan-note="'+lang+'"]');if(p)p.textContent=fee;if(n)n.textContent=note;}}</script>
 
 
-<script>document.querySelectorAll('.ti-event').forEach(el=>{if(Date.now()>=Date.parse(el.dataset.end))el.remove()});if(!document.querySelector('.ti-event'))document.querySelectorAll('#webinars,a[href="#webinars"]').forEach(el=>el.remove())</script></body></html>
+<script>document.querySelectorAll('.ti-event').forEach(el=>{if(Date.now()>=Date.parse(el.dataset.end))el.remove()});if(!document.querySelector('.ti-event'))document.querySelectorAll('#webinars,a[href="#webinars"]').forEach(el=>el.remove())</script><dialog id="ti-film" aria-label="YouTube Shorts"><div style="display:flex;align-items:center;justify-content:space-between"><a class="external" target="_blank" rel="noopener"></a><button type="button">×</button></div><div class="ti-media"></div><a class="ti-join"></a></dialog>
+<script>
+(()=>{
+ const d=document.getElementById('ti-film'), media=d.querySelector('.ti-media'),join=d.querySelector('.ti-join'),exit=d.querySelector('button'),ext=d.querySelector('.external');
+ if(!d.showModal)return;
+ exit.onclick=()=>d.close();
+ d.onclose=()=>media.replaceChildren();
+ d.onclick=e=>{if(e.target===d)d.close()};
+ join.onclick=()=>d.close();
+ document.querySelectorAll('a.ti-watch').forEach(a=>a.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+ e.preventDefault();
+ const en=a.lang==='en',frame=document.createElement('iframe');
+ ext.href=a.href;ext.textContent=en?'Watch on YouTube ↗':'Megnyitás a YouTube-on ↗';
+ exit.setAttribute('aria-label',en?'Close':'Bezárás');
+ join.href=a.dataset.join;join.textContent=en?'Register for free →':'Ingyenesen regisztrálok →';
+ frame.title=a.textContent;frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
+ frame.src='https://www.youtube-nocookie.com/embed/'+a.href.split('/').pop()+'?autoplay=1&playsinline=1';
+ media.replaceChildren(frame);d.showModal();exit.focus();
+ });
+})();
+</script></body></html>
